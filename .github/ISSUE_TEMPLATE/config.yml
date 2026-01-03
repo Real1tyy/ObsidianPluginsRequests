@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Custom Plugin Development
+    url: https://matejvavroproductivity.com/plugin-ideas/
+    about: Need a personalized plugin? Learn about our custom development services
+  - name: 🔧 Our Existing Plugins
+    url: https://matejvavroproductivity.com/tools/
+    about: Check out the Obsidian plugins we've already created
+  - name: 📺 YouTube Channel
+    url: https://www.youtube.com/@MatejVavroProductivity
+    about: Watch our productivity tools and workflows in action
+  - name: 📚 Obsidian Community Forum
+    url: https://forum.obsidian.md/
+    about: For general Obsidian questions and discussions
+  - name: 💬 Discord Community
+    url: https://discord.gg/obsidianmd
+    about: Join the Obsidian Discord for real-time chat

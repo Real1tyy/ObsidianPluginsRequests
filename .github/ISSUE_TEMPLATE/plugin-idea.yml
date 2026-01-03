@@ -1,0 +1,142 @@
+name: 💡 Plugin Idea
+description: Suggest a new Obsidian plugin idea
+title: "[PLUGIN]: "
+labels: ["plugin-idea", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Thanks for suggesting a plugin idea! 🎉
+
+        Please provide as much detail as possible to help us understand your vision.
+        The more context you provide, the better we can evaluate and prioritize your idea.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "📋 Problem Statement"
+      description: "What problem are you trying to solve? What's frustrating or missing in your current Obsidian workflow?"
+      placeholder: "I often need to... but currently there's no easy way to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: "💡 Proposed Solution"
+      description: "How would this plugin solve your problem? Describe what the plugin should do."
+      placeholder: "The plugin would allow me to... by providing..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-cases
+    attributes:
+      label: "🎯 Use Cases"
+      description: "Describe specific scenarios where you'd use this plugin. Provide concrete examples."
+      placeholder: |
+        1. When I'm reviewing my daily notes, I could...
+        2. During my weekly review, this would help me...
+        3. While researching, I could use this to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: "✨ Expected Behavior"
+      description: "What should happen when you use this plugin? Walk us through the experience."
+      placeholder: |
+        1. User opens the command palette and selects...
+        2. A modal appears with...
+        3. After clicking submit, the plugin...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "📂 Category"
+      description: "What category does this plugin fit into?"
+      options:
+        - Note Organization
+        - Task Management
+        - Content Creation
+        - Data Visualization
+        - Integration/API
+        - Automation
+        - Search & Navigation
+        - Templates & Snippets
+        - Export/Import
+        - Collaboration
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "🔥 How important is this to your workflow?"
+      description: "Help us understand the impact this would have."
+      options:
+        - Nice to have - would be useful occasionally
+        - Important - would use it regularly
+        - Critical - would significantly improve my workflow
+        - Game-changer - this would transform how I use Obsidian
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "🔄 Current Workarounds"
+      description: "How are you currently solving this problem (if at all)? What are the limitations?"
+      placeholder: "I currently use... but it's problematic because..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: similar-examples
+    attributes:
+      label: "📸 Similar Examples or Mockups"
+      description: "Share links to similar plugins, tools from other apps, screenshots, or mockups that illustrate your idea."
+      placeholder: |
+        - Similar plugin in VSCode: [link]
+        - Feature in Notion that does something similar: [link]
+        - Quick mockup: [attach image]
+    validations:
+      required: false
+
+  - type: dropdown
+    id: user-level
+    attributes:
+      label: "👤 User Experience Level"
+      description: "How would you describe your Obsidian experience?"
+      options:
+        - Beginner - just getting started
+        - Intermediate - comfortable with plugins and settings
+        - Advanced - power user with complex workflows
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: "📝 Additional Context"
+      description: "Any other information that might be helpful?"
+      placeholder: "Technical constraints, integration requirements, edge cases, etc."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "✅ Checklist"
+      description: "Please confirm the following:"
+      options:
+        - label: I have searched existing issues to make sure this idea hasn't been suggested already
+          required: true
+        - label: I understand this is a community repository and there's no guarantee of implementation
+          required: true
+        - label: I'm willing to provide additional clarification if needed
+          required: true
